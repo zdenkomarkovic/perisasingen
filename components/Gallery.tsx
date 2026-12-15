@@ -6,38 +6,47 @@ import Image from "next/image";
 const images = [
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%282%29.jpeg",
+    thumb: "/thumbs/galerie-2.webp",
     alt: "Werkstatt Postarkade Singen",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%283%29.jpeg",
+    thumb: "/thumbs/galerie-3.webp",
     alt: "Schuhreparatur Postarkade",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%284%29.jpeg",
+    thumb: "/thumbs/galerie-4.webp",
     alt: "Schlüsselservice Singen",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%285%29.jpeg",
+    thumb: "/thumbs/galerie-5.webp",
     alt: "Lederarbeiten Postarkade",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%286%29.jpeg",
+    thumb: "/thumbs/galerie-6.webp",
     alt: "Gravuren und Pokale",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%287%29.jpeg",
+    thumb: "/thumbs/galerie-7.webp",
     alt: "Stempel Anfertigung",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%288%29.jpeg",
+    thumb: "/thumbs/galerie-8.webp",
     alt: "Batteriewechsel Service",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%289%29.jpeg",
+    thumb: "/thumbs/galerie-9.webp",
     alt: "Schuhpflege und Polieren",
   },
   {
     src: "/WhatsApp%20Image%202026-02-27%20at%2010.12.11%20%2810%29.jpeg",
+    thumb: "/thumbs/galerie-10.webp",
     alt: "Postarkade Postarkade Singen",
   },
 ];
@@ -104,11 +113,10 @@ export default function Gallery() {
                   }`}
                 >
                   <Image
-                    src={img.src}
+                    src={img.thumb}
                     alt={img.alt}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-300" />
                   <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">

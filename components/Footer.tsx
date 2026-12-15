@@ -20,7 +20,7 @@ export default function Footer() {
           <div>
             <a href="#" className="inline-block mb-4">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="POSTARKADE Schuh & Schlüsseldienst"
                 width={140}
                 height={56}

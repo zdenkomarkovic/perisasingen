@@ -4,15 +4,10 @@ const nextConfig: NextConfig = {
   // Strict mode za React - hvata potencijalne probleme ranije
   reactStrictMode: true,
 
-  // Optimizacija slika - dodaj domene po potrebi
+  // Slike su unaprijed pripremljene (vidi public/thumbs), pa se ne koristi
+  // Vercel Image Optimization - nema transformacija ni cache čitanja
   images: {
-    remotePatterns: [
-      // Primer:
-      // {
-      //   protocol: "https",
-      //   hostname: "example.com",
-      // },
-    ],
+    unoptimized: true,
   },
 
   // Headers za bolju sigurnost

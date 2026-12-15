@@ -20,7 +20,7 @@ export default function Header() {
         {/* Logo */}
         <a href="#" className="flex items-center">
           <Image
-            src="/logo.png"
+            src="/logo.webp"
             alt="Postarkade Schuh & Schlüsseldienst"
             width={140}
             height={56}
